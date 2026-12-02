@@ -1,0 +1,15 @@
+test_anger (test_emotion_detection.TestEmotionDetector)
+Test detection of anger. ... ok
+test_disgust (test_emotion_detection.TestEmotionDetector)
+Test detection of disgust. ... ok
+test_fear (test_emotion_detection.TestEmotionDetector)
+Test detection of fear. ... ok
+test_joy (test_emotion_detection.TestEmotionDetector)
+Test detection of joy. ... ok
+test_sadness (test_emotion_detection.TestEmotionDetector)
+Test detection of sadness. ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.598s
+
+OK
